@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sr-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3173B5" />
+      <stop offset="100%" stop-color="#1B4775" />
+    </linearGradient>
+  </defs>
+
+  <!-- Calm Steel-Blue Squircle Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#sr-bg)" />
+  <rect
+    x="3"
+    y="3"
+    width="58"
+    height="58"
+    rx="15"
+    stroke="#FFFFFF"
+    stroke-opacity="0.18"
+    stroke-width="1.5"
+  />
+
+  <!-- Subtle Sky-Blue Accent Dot -->
+  <circle cx="51" cy="14" r="3.2" fill="#93C5FD" />
+
+  <!-- Geometric S -->
+  <path
+    d="M27.5 23.5C25.5 20.5 16.5 20 14.8 25C13.2 29.8 28 30.8 28 37.8C28 43.2 17 44 13.8 40"
+    stroke="#FBFCFE"
+    stroke-width="4.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Geometric R -->
+  <path
+    d="M35.5 42.5V21.5H43.2C47.4 21.5 49.5 24 49.5 27.3C49.5 30.6 47.4 33 43.2 33H35.5"
+    stroke="#FBFCFE"
+    stroke-width="4.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M42.8 33L49.8 42.5"
+    stroke="#FBFCFE"
+    stroke-width="4.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
