@@ -1,7 +1,27 @@
 import { samerData, type ProjectItem } from "@/data/samer";
 
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://samerramses.dev";
+const FALLBACK_SITE_URL = "https://samer-ramses.me";
+
+function resolveSiteUrl(): string {
+  const raw =
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    process.env.VERCEL_PROJECT_PRODUCTION_URL ||
+    process.env.VERCEL_URL ||
+    "";
+
+  const trimmed = raw.trim().replace(/\/+$/, "");
+  if (!trimmed) return FALLBACK_SITE_URL;
+
+  const withProtocol = /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
+
+  try {
+    return new URL(withProtocol).origin;
+  } catch {
+    return FALLBACK_SITE_URL;
+  }
+}
+
+export const SITE_URL = resolveSiteUrl();
 
 export function buildHomeJsonLd() {
   const sameAs = [samerData.socials.github, samerData.socials.linkedin].filter(
